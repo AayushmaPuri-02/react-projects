@@ -1,0 +1,35 @@
+input{
+    padding:0.5rem;
+}
+button{
+    margin-left: 2rem;
+    padding: 0.5rem;
+    color: white;
+    background-color: green;
+}
+.delbtn{
+    color: red;
+    background-color: white;
+    
+    padding: 0 0.5rem ;
+  
+    border-radius: 20%;
+    
+}
+.editbtn{
+    color: rgb(0, 0, 0);
+    background-color: rgb(10, 168, 230);
+    padding: 0 0.5rem ;
+    font-size: 0.8rem;
+     border-radius: 20%;
+     margin: 0;
+}
+
+.mark{
+    color: darkred;
+    font-size: 0.6rem;
+    padding: 2px;
+}
+.done{
+    text-decoration: line-through;
+}
