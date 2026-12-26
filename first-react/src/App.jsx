@@ -9,8 +9,12 @@ import Footer from './components/Footer.jsx'
 import Practice from './Practice.jsx'
 import Gallery from './Gallery.jsx'
 import TodoList from './TodoList.jsx'
+import Lottery from './Lottery.jsx'
 
 function App() {
+  let winCondition = (ticket)=>{
+    return ticket.every((num)=> num === ticket[0]);
+  }
   return (
     <div className='head'>
     <div className="main">
@@ -20,7 +24,9 @@ function App() {
       <Footer/>
       <Practice></Practice> */}
       {/* <Gallery></Gallery> */}
-      <TodoList/>
+      {/* <TodoList/> */}
+      {/* <Lottery n={5} winningSum={15}></Lottery> */}
+       <Lottery n={3} winCondition={winCondition}></Lottery>
     </div>
     
     </div>
