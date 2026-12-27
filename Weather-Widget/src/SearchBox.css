@@ -1,0 +1,24 @@
+.SearchBox{
+    text-align: center;
+    margin-top: 2rem;
+}
+.city-name {
+  margin-right: 2rem !important;
+}
+.formInfo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.search-button{
+    padding: 0  !important;
+    font-size: 0.5rem !important;
+}
+.Info-Box{
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 2rem;
+}
