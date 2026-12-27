@@ -10,6 +10,10 @@ import Practice from './Practice.jsx'
 import Gallery from './Gallery.jsx'
 import TodoList from './TodoList.jsx'
 import Lottery from './Lottery.jsx'
+import Form from './Form.jsx'
+import Commentform from './Commentform.jsx'
+import Comment from './Comment.jsx'
+
 
 function App() {
   let winCondition = (ticket)=>{
@@ -18,6 +22,7 @@ function App() {
   return (
     <div className='head'>
     <div className="main">
+     
       {/* <Info/>
       <About/>
       <Interests/>
@@ -26,7 +31,10 @@ function App() {
       {/* <Gallery></Gallery> */}
       {/* <TodoList/> */}
       {/* <Lottery n={5} winningSum={15}></Lottery> */}
-       <Lottery n={3} winCondition={winCondition}></Lottery>
+       {/* <Lottery n={3} winCondition={winCondition}></Lottery> */}
+       {/* <Form></Form> */}
+       <Comment></Comment>
+       
     </div>
     
     </div>
